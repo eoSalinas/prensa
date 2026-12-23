@@ -811,6 +811,35 @@ dd {
   color: var(--ink-soft);
 }
 
+.good-to-know {
+  margin-top: 2rem;
+  padding: 1.25rem;
+  border: 1px solid var(--line);
+  border-radius: 0.5rem;
+}
+
+.good-to-know h3 {
+  margin-bottom: 0.5rem;
+  font-size: 1.2rem;
+}
+
+.good-to-know p,
+.good-to-know ul {
+  color: var(--ink-soft);
+}
+
+.good-to-know p {
+  margin-bottom: 0.75rem;
+}
+
+.good-to-know ul {
+  padding-left: 1.25rem;
+}
+
+.good-to-know li + li {
+  margin-top: 0.35rem;
+}
+
 .more {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
